@@ -1,8 +1,8 @@
 # User Directory - Tugas Pertemuan 9 (Reactive Data Pipeline)
 
 - NIM: 0102523033 (digit 3, tema **User Directory**)
-- Nama: _[isi nama]_
-- Repository: _[isi URL GitHub]_
+- Nama: M. Ikmal
+- Repository: https://github.com/ikmaale/UserDirectory-Tugas09
 
 ## Fitur
 - Mengambil daftar user dari REST API dengan Retrofit
